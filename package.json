@@ -1,0 +1,17 @@
+{
+  "name": "hemmas-mohamed-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dark Luxury WordPress & Web Developer Portfolio for Hemmas Mohamed, ready for GitHub and Vercel with Resend serverless contact API and Cal.com integration.",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "dev": "npx serve public",
+    "check": "node --check api/contact.js && node --check public/js/main.js"
+  },
+  "dependencies": {
+    "resend": "^4.0.0"
+  }
+}

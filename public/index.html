@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hemmas Mohamed — Professional Web Developer</title>
+  <meta name="description" content="Hemmas Mohamed is a professional WordPress and web developer building fast, mobile-friendly, conversion-ready websites for businesses and founders." />
+  <link rel="icon" href="/assets/images/hm-monogram-favicon-150x150.png" sizes="32x32" />
+  <link rel="icon" href="/assets/images/hm-monogram-favicon-300x300.png" sizes="192x192" />
+  <link rel="apple-touch-icon" href="/assets/images/hm-monogram-favicon-300x300.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Hemmas Mohamed — Professional Web Developer" />
+  <meta property="og:description" content="Fast, mobile-friendly, and easy-to-manage WordPress websites designed to help your business grow online." />
+  <meta property="og:image" content="/assets/images/hemmas-hero-portrait-gold.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap" />
+  <link rel="preload" href="/data/projects.json" as="fetch" crossorigin />
+  <link rel="stylesheet" href="/css/style.css" />
+
+  <script>
+    (function () {
+      if (!window.matchMedia || !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.classList.add('hm-motion-ready');
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header id="masthead" class="hm-header" role="banner" aria-label="Primary Header">
+    <div class="hm-header-inner">
+      <div class="hm-header-left">
+        <a href="#hero" class="hm-brand-mark" rel="home" aria-label="Hemmas Mohamed — Home">
+          <span class="hm-brand-ring">
+            <img src="/assets/images/hm-monogram-logo-transparent-300x171.png" alt="Hemmas Mohamed HM Monogram Logo" width="44" height="25" decoding="async" />
+          </span>
+        </a>
+      </div>
+
+      <nav id="primary-site-navigation-desktop" class="hm-nav-desktop" aria-label="Primary Navigation">
+        <ul id="hm-primary-menu" class="hm-nav-list">
+          <li><a href="#hero" class="is-active-section">Home</a></li>
+          <li><a href="#work">Portfolio</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="hm-header-right">
+        <a href="#contact" class="hm-header-cta">
+          <span>Contact Me</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14" />
+            <path d="m12 5 7 7-7 7" />
+          </svg>
+        </a>
+
+        <button type="button" id="hm-mobile-toggle" class="hm-mobile-toggle" aria-expanded="false" aria-controls="hm-mobile-drawer" aria-label="Toggle navigation menu">
+          <svg class="hm-icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg class="hm-icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="hm-mobile-drawer" class="hm-mobile-drawer" hidden>
+      <nav class="hm-nav-mobile" aria-label="Mobile Navigation">
+        <ul id="hm-mobile-menu" class="hm-mobile-list">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#work">Portfolio</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="hm-mobile-cta">
+          <span>Contact Me</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" aria-hidden="true">
+            <path d="M5 12h14" />
+            <path d="m12 5 7 7-7 7" />
+          </svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="primary">
+    <!-- SECTION 01: HERO -->
+    <section id="hero" class="hm-hero">
+      <div class="hm-container--hero">
+        <div class="hm-hero-row">
+          <div class="hm-hero-col-copy">
+            <div class="hm-hero-identity hm-hero-s1">
+              <p class="hm-hero-name">Hemmas Mohamed</p>
+              <p class="hm-hero-role">Professional Web Developer</p>
+            </div>
+
+            <h1 class="hm-hero-h1 hm-hero-s2">
+              Websites Built for<br />
+              <span class="hm-serif-gold hm-typed-wrap">
+                <span id="hm-typed-text">Real Business Growth</span><span class="hm-typed-cursor" aria-hidden="true"></span>
+              </span>
+            </h1>
+
+            <p class="hm-hero-desc hm-hero-s3">
+              I am a professional web developer building fast, mobile-friendly WordPress websites that look trustworthy, load quickly, and help turn visitors into real clients.
+            </p>
+
+            <div class="hm-hero-cta-row hm-hero-s4">
+              <a href="#work" class="hm-btn-pill hm-btn-pill--hero">
+                <span>View My Work &nbsp;&rarr;</span>
+              </a>
+            </div>
+
+            <div class="hm-hero-bottom-meta hm-hero-s5">
+              <span class="hm-hero-meta-link">
+                <span class="hm-availability-dot" aria-hidden="true"></span>
+                <span>Available for select projects</span>
+              </span>
+              <a href="mailto:hemmasmohamed7@gmail.com" class="hm-hero-meta-link">hemmasmohamed7@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="hm-hero-col-visual">
+            <div class="hm-hero-portrait-stage hm-hero-s4">
+              <div class="hm-hero-aura" aria-hidden="true"></div>
+              <div class="hm-hero-beams" aria-hidden="true"></div>
+              <svg class="hm-hero-lines" viewBox="0 0 900 780" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <defs>
+                  <linearGradient id="hmGoldArcMain" x1="60" y1="680" x2="880" y2="190" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#C8A26A" stop-opacity="0" />
+                    <stop offset="28%" stop-color="#C8A26A" stop-opacity="0.72" />
+                    <stop offset="68%" stop-color="#E2C391" stop-opacity="0.52" />
+                    <stop offset="100%" stop-color="#C8A26A" stop-opacity="0.06" />
+                  </linearGradient>
+                  <linearGradient id="hmGoldArcSoft" x1="120" y1="760" x2="860" y2="80" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#C8A26A" stop-opacity="0" />
+                    <stop offset="42%" stop-color="#C8A26A" stop-opacity="0.34" />
+                    <stop offset="100%" stop-color="#C8A26A" stop-opacity="0.04" />
+                  </linearGradient>
+                  <linearGradient id="hmGoldArcWide" x1="0" y1="540" x2="900" y2="340" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#C8A26A" stop-opacity="0" />
+                    <stop offset="48%" stop-color="#C8A26A" stop-opacity="0.26" />
+                    <stop offset="100%" stop-color="#C8A26A" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+                <path d="M 110 730 C 210 470, 510 270, 895 250" stroke="url(#hmGoldArcMain)" stroke-width="1.6" />
+                <path d="M 35 610 C 200 320, 490 120, 885 75" stroke="url(#hmGoldArcSoft)" stroke-width="1.1" />
+                <path d="M 190 775 C 360 560, 620 420, 900 410" stroke="url(#hmGoldArcWide)" stroke-width="1.15" />
+                <circle cx="520" cy="440" r="310" stroke="url(#hmGoldArcWide)" stroke-width="0.9" />
+              </svg>
+              <div class="hm-hero-portrait-mask">
+                <img
+                  src="/assets/images/hemmas-hero-portrait-gold.jpg"
+                  alt="Hemmas Mohamed — Professional Web Developer portrait"
+                  class="hm-hero-portrait-img"
+                  width="819"
+                  height="1024"
+                  fetchpriority="high"
+                  decoding="async"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 02: PORTFOLIO / SELECTED WORK -->
+    <section id="work" class="hm-section hm-section--alt hm-section-work">
+      <div class="hm-container">
+        <p class="hm-eyebrow hm-reveal" data-hm-reveal="1">Portfolio</p>
+        <h2 class="hm-sec-h2 hm-reveal" data-hm-reveal="1">Selected <span class="hm-serif-gold">Work</span></h2>
+        <p class="hm-work-intro hm-reveal" data-hm-reveal="1">
+          Examples of my WordPress work and clean website layouts—built for speed, clarity, and real business use.
+        </p>
+
+        <div id="hm-portfolio-root">
+          <div class="hm-portfolio-shell">
+            <div class="hm-work-filters hm-reveal" data-hm-reveal="1" role="toolbar" aria-label="Filter projects by category">
+              <button type="button" class="hm-filter-btn is-active" data-hm-filter="all" aria-pressed="true">All Work <span class="hm-filter-count">03</span></button>
+              <button type="button" class="hm-filter-btn" data-hm-filter="personal" aria-pressed="false">Personal Showcase <span class="hm-filter-count">02</span></button>
+              <button type="button" class="hm-filter-btn" data-hm-filter="client" aria-pressed="false">Client Projects <span class="hm-filter-count">01</span></button>
+            </div>
+
+            <article class="hm-work-featured hm-reveal" data-hm-reveal="1" data-hm-category="personal">
+              <div class="hm-featured-stage">
+                <img src="/assets/images/hm-monogram-logo-transparent-1024x584.png" alt="Hemmas Mohamed — Official Website project preview" class="hm-featured-bg" loading="lazy" decoding="async" />
+                <div class="hm-featured-vignette" aria-hidden="true"></div>
+                <span class="hm-work-badge">Featured Personal Build · Live</span>
+
+                <div class="hm-browser-mockup" aria-hidden="true">
+                  <div class="hm-browser-bar">
+                    <span class="hm-b-dots"><i></i><i></i><i></i></span>
+                    <span class="hm-b-url">hemmasmohamed.site</span>
+                  </div>
+                  <div class="hm-browser-screen">
+                    <div class="hm-b-copy">
+                      <span class="hm-b-tag">Web Developer</span>
+                      <span class="hm-b-head">Websites Built for<br /><em>Real Business Growth</em></span>
+                      <span class="hm-b-pill">View My Work</span>
+                    </div>
+                    <div class="hm-b-photo">
+                      <img src="/assets/images/hemmas-hero-portrait-gold-240x300.jpg" alt="" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="hm-featured-body">
+                <div class="hm-work-top-meta">
+                  <span class="hm-work-index">01</span>
+                  <span class="hm-work-cat">Business &amp; Portfolio Website</span>
+                </div>
+                <h3 class="hm-featured-title">Hemmas Mohamed — Official Website</h3>
+                <p class="hm-work-desc">A custom dark-luxury WordPress website engineered for clear client positioning, fast page loads, responsive mobile navigation, and a native contact system.</p>
+                <ul class="hm-work-deliverables">
+                  <li>Custom 3-zone header with mobile menu drawer</li>
+                  <li>Hero showcase with live typing headline</li>
+                  <li>Secure contact form &amp; Cal.com 15-min booking</li>
+                </ul>
+                <div class="hm-work-tech">
+                  <span class="hm-tech-chip">WordPress</span>
+                  <span class="hm-tech-chip">Elementor</span>
+                  <span class="hm-tech-chip">Custom CSS/JS</span>
+                  <span class="hm-tech-chip">Serverless API</span>
+                </div>
+                <div class="hm-featured-actions">
+                  <button
+                    type="button"
+                    class="hm-btn-pill hm-btn-sm"
+                    data-hm-project="1"
+                    data-category="01 · Featured Personal Build · Live"
+                    data-title="Hemmas Mohamed — Official Website"
+                    data-summary="A custom dark-luxury WordPress website engineered for clear client positioning, fast page loads, responsive mobile navigation, and a native contact system."
+                    data-deliverables="Custom 3-zone header with mobile menu drawer|Hero showcase with live typing headline|Secure contact form & Cal.com 15-min booking"
+                    data-tech="WordPress, Elementor, Custom CSS/JS, Serverless API"
+                    data-cta="Start a Similar Project"
+                    data-href="#contact"
+                  >
+                    <span>Inspect Build</span>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" aria-hidden="true">
+                      <path d="M7 17 17 7" />
+                      <path d="M7 7h10v10" />
+                    </svg>
+                  </button>
+                  <a href="#contact" class="hm-work-link-muted">Request Similar Build &rarr;</a>
+                </div>
+              </div>
+            </article>
+
+            <div class="hm-work-subgrid hm-reveal-stagger" data-hm-reveal="stagger">
+              <article class="hm-work-card" data-hm-category="personal">
+                <div class="hm-work-media">
+                  <img src="/assets/images/hm-monogram-logo-transparent-1024x584.png" alt="Dark Luxury Design &amp; Speed System project preview" loading="lazy" decoding="async" />
+                  <div class="hm-work-overlay" aria-hidden="true"></div>
+                  <span class="hm-work-badge">Personal Showcase</span>
+                  <span class="hm-work-num-tag" aria-hidden="true">02</span>
+                </div>
+                <div class="hm-work-body">
+                  <span class="hm-work-cat">Layout &amp; Performance System</span>
+                  <h3 class="hm-work-title">Dark Luxury Design &amp; Speed System</h3>
+                  <p class="hm-work-desc">A structured WordPress design kit built with legible typography, consistent spacing, and lightweight scroll animations that never slow down your website.</p>
+                  <ul class="hm-work-deliverables">
+                    <li>Global color &amp; font system for easy editing</li>
+                    <li>Desktop, tablet, and mobile breakpoint tuning</li>
+                    <li>Zero heavy animation libraries for faster loading</li>
+                  </ul>
+                  <div class="hm-work-tech">
+                    <span class="hm-tech-chip">Elementor Kit</span>
+                    <span class="hm-tech-chip">Responsive Grid</span>
+                    <span class="hm-tech-chip">Speed Hygiene</span>
+                    <span class="hm-tech-chip">Accessibility</span>
+                  </div>
+                  <button
+                    type="button"
+                    class="hm-work-trigger"
+                    data-hm-project="1"
+                    data-category="02 · Personal Showcase"
+                    data-title="Dark Luxury Design & Speed System"
+                    data-summary="A structured WordPress design kit built with legible typography, consistent spacing, and lightweight scroll animations that never slow down your website."
+                    data-deliverables="Global color & font system for easy editing|Desktop, tablet, and mobile breakpoint tuning|Zero heavy animation libraries for faster loading"
+                    data-tech="Elementor Kit, Responsive Grid, Speed Hygiene, Accessibility"
+                    data-cta="See How I Work"
+                    data-href="#process"
+                  >
+                    <span>View Details</span>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7" />
+                      <path d="M7 7h10v10" />
+                    </svg>
+                  </button>
+                </div>
+              </article>
+
+              <article class="hm-work-card hm-work-card--emblem" data-hm-category="client">
+                <div class="hm-work-media">
+                  <img src="/assets/images/hm-monogram-logo-transparent-1024x584.png" alt="Custom Client Websites project preview" loading="lazy" decoding="async" />
+                  <div class="hm-work-overlay" aria-hidden="true"></div>
+                  <span class="hm-work-badge">Client Work · Private</span>
+                  <span class="hm-work-num-tag" aria-hidden="true">03</span>
+                </div>
+                <div class="hm-work-body">
+                  <span class="hm-work-cat">Confidential Client Portfolio</span>
+                  <h3 class="hm-work-title">Custom Client Websites</h3>
+                  <p class="hm-work-desc">Commercial client builds and custom business websites are shared privately during a consultation call while public case studies are pending client release.</p>
+                  <ul class="hm-work-deliverables">
+                    <li>Tailored business websites &amp; landing pages</li>
+                    <li>Clean content management for business owners</li>
+                    <li>Private portfolio walkthrough upon inquiry</li>
+                  </ul>
+                  <div class="hm-work-tech">
+                    <span class="hm-tech-chip">WordPress</span>
+                    <span class="hm-tech-chip">Elementor</span>
+                    <span class="hm-tech-chip">Business Sites</span>
+                    <span class="hm-tech-chip">Optimization</span>
+                  </div>
+                  <button
+                    type="button"
+                    class="hm-work-trigger"
+                    data-hm-project="1"
+                    data-category="03 · Client Work · Private"
+                    data-title="Custom Client Websites"
+                    data-summary="Commercial client builds and custom business websites are shared privately during a consultation call while public case studies are pending client release."
+                    data-deliverables="Tailored business websites & landing pages|Clean content management for business owners|Private portfolio walkthrough upon inquiry"
+                    data-tech="WordPress, Elementor, Business Sites, Optimization"
+                    data-cta="Request Private Examples"
+                    data-href="#contact"
+                  >
+                    <span>Request Examples</span>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7" />
+                      <path d="M7 7h10v10" />
+                    </svg>
+                  </button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03: ABOUT ME -->
+    <section id="about" class="hm-section hm-section--dark">
+      <div class="hm-container">
+        <div class="hm-about-row">
+          <div class="hm-about-col-visual hm-reveal" data-hm-reveal="1">
+            <div class="hm-about-frame">
+              <div class="hm-about-img-wrap">
+                <img
+                  src="/assets/images/Cinematic-Monochrome-Profile-Portrait-1-1024x1024.png"
+                  alt="Hemmas Mohamed — WordPress Developer profile portrait"
+                  width="1024"
+                  height="1024"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="hm-about-img-vignette" aria-hidden="true"></div>
+                <span class="hm-about-corner hm-about-corner--tl" aria-hidden="true"></span>
+                <span class="hm-about-corner hm-about-corner--br" aria-hidden="true"></span>
+              </div>
+              <div class="hm-about-caption">
+                <div>
+                  <span class="hm-about-cap-name">Hemmas Mohamed</span>
+                  <span class="hm-about-cap-role">WordPress &amp; Web Developer</span>
+                </div>
+                <span class="hm-about-status-pill">
+                  <span class="hm-availability-dot" aria-hidden="true"></span>
+                  <span>Available for Projects</span>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hm-about-col-copy hm-reveal" data-hm-reveal="1">
+            <p class="hm-eyebrow">About Me</p>
+            <h2 class="hm-sec-h2 hm-sec-h2--split">A Web Developer Focused on <span class="hm-serif-gold">Your Results</span></h2>
+
+            <div class="hm-about-showcase">
+              <p class="hm-about-lead">I am Hemmas Mohamed, a professional web developer helping businesses, founders, and agencies build clean, credible websites that earn client trust.</p>
+
+              <blockquote class="hm-about-quote">Your website is often the first conversation with a new customer—it should feel fast, clear, and dependable from the very first second.</blockquote>
+
+              <div class="hm-about-tabs" role="tablist" aria-label="About details">
+                <button type="button" class="hm-about-tab is-active" role="tab" aria-selected="true" aria-controls="hm-about-panel-approach" id="hm-tab-approach" data-hm-about-tab="approach">How I Build</button>
+                <button type="button" class="hm-about-tab" role="tab" aria-selected="false" aria-controls="hm-about-panel-clients" id="hm-tab-clients" data-hm-about-tab="clients">Who I Work With</button>
+              </div>
+
+              <div id="hm-about-panel-approach" class="hm-about-panel" role="tabpanel" aria-labelledby="hm-tab-approach">
+                <div class="hm-about-cards">
+                  <div class="hm-about-card">
+                    <span class="hm-about-card-num">01</span>
+                    <span class="hm-about-card-title">Clear Business Structure</span>
+                    <p class="hm-about-card-desc">Pages organized so visitors quickly understand what you offer and how to contact you.</p>
+                  </div>
+                  <div class="hm-about-card">
+                    <span class="hm-about-card-num">02</span>
+                    <span class="hm-about-card-title">Fast &amp; Lightweight</span>
+                    <p class="hm-about-card-desc">Clean code and zero bloated plugins so pages open smoothly on mobile data and desktop.</p>
+                  </div>
+                  <div class="hm-about-card">
+                    <span class="hm-about-card-num">03</span>
+                    <span class="hm-about-card-title">Easy to Manage</span>
+                    <p class="hm-about-card-desc">Update your own text, services, and photos anytime in WordPress without breaking layouts.</p>
+                  </div>
+                  <div class="hm-about-card">
+                    <span class="hm-about-card-num">04</span>
+                    <span class="hm-about-card-title">Every Screen Tested</span>
+                    <p class="hm-about-card-desc">Carefully verified across phones, tablets, and laptops for smooth reading and clickable buttons.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div id="hm-about-panel-clients" class="hm-about-panel" role="tabpanel" aria-labelledby="hm-tab-clients" hidden>
+                <div class="hm-about-cards">
+                  <div class="hm-about-card">
+                    <span class="hm-about-card-num">01</span>
+                    <span class="hm-about-card-title">Businesses &amp; Entrepreneurs</span>
+                    <p class="hm-about-card-desc">Company websites built to look trustworthy, explain your services clearly, and win client inquiries.</p>
+                  </div>
+                  <div class="hm-about-card">
+                    <span class="hm-about-card-num">02</span>
+                    <span class="hm-about-card-title">Founders &amp; Personal Brands</span>
+                    <p class="hm-about-card-desc">Polished portfolio and authority websites tailored around your real work and direct contact flow.</p>
+                  </div>
+                  <div class="hm-about-card hm-about-card--wide">
+                    <span class="hm-about-card-num">03</span>
+                    <span class="hm-about-card-title">Digital Agencies &amp; Teams</span>
+                    <p class="hm-about-card-desc">Reliable WordPress and Elementor development support with clean structure, responsive precision, and clear communication.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="hm-about-facts">
+                <div>
+                  <span class="hm-about-fact-label">Core Stack</span>
+                  <span class="hm-about-fact-val">WordPress &amp; Elementor</span>
+                </div>
+                <div>
+                  <span class="hm-about-fact-label">Focus</span>
+                  <span class="hm-about-fact-val">Speed, Clarity &amp; Mobile UX</span>
+                </div>
+                <div>
+                  <span class="hm-about-fact-label">Collaboration</span>
+                  <span class="hm-about-fact-val">Remote · Worldwide</span>
+                </div>
+              </div>
+
+              <div class="hm-about-actions">
+                <a href="#contact" class="hm-btn-pill hm-btn-sm">
+                  <span>Work With Me</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" aria-hidden="true">
+                    <path d="M5 12h14" />
+                    <path d="m12 5 7 7-7 7" />
+                  </svg>
+                </a>
+                <a href="#services" class="hm-work-link-muted">Explore Services &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04: SERVICES -->
+    <section id="services" class="hm-section hm-section--alt">
+      <div class="hm-container">
+        <p class="hm-eyebrow hm-reveal" data-hm-reveal="1">What I Do</p>
+        <h2 class="hm-sec-h2 hm-reveal" data-hm-reveal="1">Web Development <span class="hm-serif-gold">Services</span></h2>
+
+        <div class="hm-services-shell">
+          <p class="hm-section-lead hm-reveal" data-hm-reveal="1">Focused WordPress services built for business owners, founders, and teams who value clarity, speed, and reliability.</p>
+
+          <div class="hm-services-grid hm-reveal-stagger" data-hm-reveal="stagger">
+            <article class="hm-service-card">
+              <div class="hm-service-top">
+                <span class="hm-service-icon-box" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M8 14h4"/>
+                  </svg>
+                </span>
+                <div class="hm-service-meta">
+                  <span class="hm-service-tag">Core Build</span>
+                  <span class="hm-service-num">01</span>
+                </div>
+              </div>
+              <h3 class="hm-service-title">WordPress Website Development</h3>
+              <p class="hm-service-desc">Complete, custom WordPress websites built to be fast, dependable, and simple for you to update.</p>
+              <ul class="hm-service-points">
+                <li>Clean WordPress architecture &amp; theme setup</li>
+                <li>Organized pages ready for easy text/photo edits</li>
+                <li>Verified contact system with spam protection</li>
+              </ul>
+              <div class="hm-service-foot">
+                <a href="#contact" class="hm-service-cta" data-hm-select-service="New Business Website">
+                  <span>Inquire About This</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="hm-service-card">
+              <div class="hm-service-top">
+                <span class="hm-service-icon-box" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="18" height="8" rx="1.5"/>
+                  </svg>
+                </span>
+                <div class="hm-service-meta">
+                  <span class="hm-service-tag">Visual Design</span>
+                  <span class="hm-service-num">02</span>
+                </div>
+              </div>
+              <h3 class="hm-service-title">Elementor Website Design &amp; Build</h3>
+              <p class="hm-service-desc">Modern, flexible page layouts crafted with Elementor so you have full control over your content.</p>
+              <ul class="hm-service-points">
+                <li>Custom section styling matched to your brand</li>
+                <li>Global color palette and typography consistency</li>
+                <li>Reusable sections easy to maintain without code</li>
+              </ul>
+              <div class="hm-service-foot">
+                <a href="#contact" class="hm-service-cta" data-hm-select-service="WordPress &amp; Elementor Website">
+                  <span>Inquire About This</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="hm-service-card">
+              <div class="hm-service-top">
+                <span class="hm-service-icon-box" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/>
+                  </svg>
+                </span>
+                <div class="hm-service-meta">
+                  <span class="hm-service-tag">Client Focus</span>
+                  <span class="hm-service-num">03</span>
+                </div>
+              </div>
+              <h3 class="hm-service-title">Custom Business Websites</h3>
+              <p class="hm-service-desc">Clear, trustworthy websites and landing pages designed to explain your services and bring in client inquiries.</p>
+              <ul class="hm-service-points">
+                <li>Clear messaging structured around buyer questions</li>
+                <li>Intentional calls-to-action guiding inquiries</li>
+                <li>Built for founders, companies, and service teams</li>
+              </ul>
+              <div class="hm-service-foot">
+                <a href="#contact" class="hm-service-cta" data-hm-select-service="New Business Website">
+                  <span>Inquire About This</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="hm-service-card">
+              <div class="hm-service-top">
+                <span class="hm-service-icon-box" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="14" height="11" rx="2"/><path d="M6 19h6"/><rect x="17" y="9" width="5" height="11" rx="1"/>
+                  </svg>
+                </span>
+                <div class="hm-service-meta">
+                  <span class="hm-service-tag">Cross-Device</span>
+                  <span class="hm-service-num">04</span>
+                </div>
+              </div>
+              <h3 class="hm-service-title">Mobile &amp; Responsive Development</h3>
+              <p class="hm-service-desc">Carefully tested layouts so your site looks sharp and works smoothly on smartphones, tablets, and desktops.</p>
+              <ul class="hm-service-points">
+                <li>Custom Flexbox/Grid rules across every screen width</li>
+                <li>Clean mobile navigation drawer and tap targets</li>
+                <li>Zero horizontal scrolling or clipped layouts</li>
+              </ul>
+              <div class="hm-service-foot">
+                <a href="#contact" class="hm-service-cta" data-hm-select-service="Website Redesign">
+                  <span>Inquire About This</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="hm-service-card">
+              <div class="hm-service-top">
+                <span class="hm-service-icon-box" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 14l4-4"/><path d="M3.34 17A10 10 0 1 1 20.66 17"/><path d="M12 4v2"/>
+                  </svg>
+                </span>
+                <div class="hm-service-meta">
+                  <span class="hm-service-tag">Performance</span>
+                  <span class="hm-service-num">05</span>
+                </div>
+              </div>
+              <h3 class="hm-service-title">Website Speed &amp; Optimization</h3>
+              <p class="hm-service-desc">Cleaner setup, faster loading pages, and SEO-friendly structure to give every visitor a smooth experience.</p>
+              <ul class="hm-service-points">
+                <li>Trimming bloated scripts and heavy animation libraries</li>
+                <li>Properly sized, lazy-loaded media assets</li>
+                <li>Clean HTML hierarchy and accessible contrast</li>
+              </ul>
+              <div class="hm-service-foot">
+                <a href="#contact" class="hm-service-cta" data-hm-select-service="Speed &amp; Mobile Optimization">
+                  <span>Inquire About This</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 05: PROCESS -->
+    <section id="process" class="hm-section hm-section--dark">
+      <div class="hm-container">
+        <p class="hm-eyebrow hm-reveal" data-hm-reveal="1">How We Work Together</p>
+        <h2 class="hm-sec-h2 hm-reveal" data-hm-reveal="1">Simple 4-Step <span class="hm-serif-gold">Process</span></h2>
+
+        <div class="hm-process-shell">
+          <p class="hm-section-lead hm-reveal" data-hm-reveal="1">Every project follows four transparent stages from our first conversation to launch—with clear review checkpoints along the way.</p>
+
+          <div class="hm-process-track hm-reveal-stagger" data-hm-reveal="stagger">
+            <article class="hm-process-step">
+              <div class="hm-process-head">
+                <span class="hm-process-badge">01</span>
+                <span class="hm-process-step-tag">Step 01</span>
+              </div>
+              <h3 class="hm-process-title">Discover &amp; Plan</h3>
+              <p class="hm-process-desc">We discuss your business, your audience, and the exact pages visitors need to see first.</p>
+              <div class="hm-process-meta">
+                <span class="hm-process-meta-label">Stage Output</span>
+                <span class="hm-process-meta-val">Clear sitemap, scope &amp; goals</span>
+              </div>
+            </article>
+
+            <article class="hm-process-step">
+              <div class="hm-process-head">
+                <span class="hm-process-badge">02</span>
+                <span class="hm-process-step-tag">Step 02</span>
+              </div>
+              <h3 class="hm-process-title">Structure &amp; Design</h3>
+              <p class="hm-process-desc">I organize clean section layouts, readable typography, and intuitive navigation around your message.</p>
+              <div class="hm-process-meta">
+                <span class="hm-process-meta-label">Stage Output</span>
+                <span class="hm-process-meta-val">Aligned visual direction &amp; UX</span>
+              </div>
+            </article>
+
+            <article class="hm-process-step">
+              <div class="hm-process-head">
+                <span class="hm-process-badge">03</span>
+                <span class="hm-process-step-tag">Step 03</span>
+              </div>
+              <h3 class="hm-process-title">WordPress Build</h3>
+              <p class="hm-process-desc">I build your website cleanly in WordPress and Elementor with lightweight code and responsive precision.</p>
+              <div class="hm-process-meta">
+                <span class="hm-process-meta-label">Stage Output</span>
+                <span class="hm-process-meta-val">Fast, easy-to-edit live build</span>
+              </div>
+            </article>
+
+            <article class="hm-process-step">
+              <div class="hm-process-head">
+                <span class="hm-process-badge">04</span>
+                <span class="hm-process-step-tag">Step 04</span>
+              </div>
+              <h3 class="hm-process-title">Test &amp; Launch</h3>
+              <p class="hm-process-desc">I verify every button, link, form, and mobile breakpoint before optimizing speed and launching cleanly.</p>
+              <div class="hm-process-meta">
+                <span class="hm-process-meta-label">Stage Output</span>
+                <span class="hm-process-meta-val">Verified launch &amp; clean handover</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="hm-process-footer hm-reveal" data-hm-reveal="1">
+            <div class="hm-process-notes">
+              <span class="hm-process-note-item">Direct communication at every step</span>
+              <span class="hm-process-note-item">You review and approve before launch</span>
+              <span class="hm-process-note-item">Built so you can update content easily</span>
+            </div>
+            <a href="#contact" class="hm-btn-pill hm-btn-sm">
+              <span>Start With Step 01</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" aria-hidden="true">
+                <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 06: TECHNOLOGIES & SKILLS -->
+    <section id="technologies" class="hm-section hm-section--alt">
+      <div class="hm-container">
+        <p class="hm-eyebrow hm-reveal" data-hm-reveal="1">Skills &amp; Tools</p>
+        <h2 class="hm-sec-h2 hm-reveal" data-hm-reveal="1">Tools I Use to <span class="hm-serif-gold">Build Your Site</span></h2>
+
+        <div class="hm-tech-shell">
+          <p class="hm-section-lead hm-reveal" data-hm-reveal="1">A reliable, maintainable toolkit chosen for clean design, fast loading speeds, and effortless editing after launch.</p>
+
+          <div class="hm-tech-grid hm-reveal-stagger" data-hm-reveal="stagger">
+            <article class="hm-tech-item hm-tech-item--featured">
+              <div class="hm-tech-head">
+                <span class="hm-tech-icon-box" aria-hidden="true">
+                  <svg class="hm-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="9"/><path d="M4.5 9.5l4.2 10.2L11.5 12l2.8 7.7 4-9.5"/><path d="M7 9.5h2.5M14.5 9.5H17"/>
+                  </svg>
+                </span>
+                <span class="hm-tech-tag">CMS Platform · Core</span>
+              </div>
+              <h3 class="hm-tech-name">WordPress</h3>
+              <p class="hm-tech-note">Reliable, scalable foundation so your business owns its website completely and can update pages anytime.</p>
+              <div class="hm-tech-pills">
+                <span class="hm-tech-chip">Easy Content Editing</span>
+                <span class="hm-tech-chip">Clean Site Setup</span>
+                <span class="hm-tech-chip">Business Ready</span>
+              </div>
+            </article>
+
+            <article class="hm-tech-item">
+              <div class="hm-tech-head">
+                <span class="hm-tech-icon-box" aria-hidden="true">
+                  <svg class="hm-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 8v8M12 8h4M12 12h3M12 16h4"/>
+                  </svg>
+                </span>
+                <span class="hm-tech-tag">Visual Builder</span>
+              </div>
+              <h3 class="hm-tech-name">Elementor</h3>
+              <p class="hm-tech-note">Clean, flexible page layouts where you can update text, photos, and sections without touching code.</p>
+            </article>
+
+            <article class="hm-tech-item">
+              <div class="hm-tech-head">
+                <span class="hm-tech-icon-box" aria-hidden="true">
+                  <svg class="hm-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/><path d="M14.5 4l-5 16"/>
+                  </svg>
+                </span>
+                <span class="hm-tech-tag">Clean Structure</span>
+              </div>
+              <h3 class="hm-tech-name">HTML</h3>
+              <p class="hm-tech-note">Semantic, well-organized markup that search engines and accessibility tools understand clearly.</p>
+            </article>
+
+            <article class="hm-tech-item">
+              <div class="hm-tech-head">
+                <span class="hm-tech-icon-box" aria-hidden="true">
+                  <svg class="hm-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/>
+                  </svg>
+                </span>
+                <span class="hm-tech-tag">Visual Craft</span>
+              </div>
+              <h3 class="hm-tech-name">CSS</h3>
+              <p class="hm-tech-note">Tailored spacing, typography, and refined Dark Luxury polish that sets your brand apart.</p>
+            </article>
+
+            <article class="hm-tech-item">
+              <div class="hm-tech-head">
+                <span class="hm-tech-icon-box" aria-hidden="true">
+                  <svg class="hm-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/>
+                  </svg>
+                </span>
+                <span class="hm-tech-tag">Interactivity</span>
+              </div>
+              <h3 class="hm-tech-name">JavaScript</h3>
+              <p class="hm-tech-note">Smooth drawers, project modals, filters, and live form validation without bloated libraries.</p>
+            </article>
+
+            <article class="hm-tech-item">
+              <div class="hm-tech-head">
+                <span class="hm-tech-icon-box" aria-hidden="true">
+                  <svg class="hm-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="14" height="11" rx="2"/><path d="M6 19h6"/><rect x="17" y="9" width="5" height="11" rx="1"/>
+                  </svg>
+                </span>
+                <span class="hm-tech-tag">Multi-Device</span>
+              </div>
+              <h3 class="hm-tech-name">Responsive Design</h3>
+              <p class="hm-tech-note">Pages tuned across phones, tablets, and desktops so reading and buttons always feel natural.</p>
+            </article>
+
+            <article class="hm-tech-item">
+              <div class="hm-tech-head">
+                <span class="hm-tech-icon-box" aria-hidden="true">
+                  <svg class="hm-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 14l4-4"/><path d="M3.34 17A10 10 0 1 1 20.66 17"/><path d="M12 4v2"/>
+                  </svg>
+                </span>
+                <span class="hm-tech-tag">Core Speed</span>
+              </div>
+              <h3 class="hm-tech-name">Performance Optimization</h3>
+              <p class="hm-tech-note">Lightweight asset loading and properly sized images so visitors never wait on slow pages.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 07: GET IN TOUCH -->
+    <section id="contact" class="hm-section hm-section--dark">
+      <div class="hm-container">
+        <div class="hm-contact-row">
+          <div class="hm-contact-col-left hm-reveal" data-hm-reveal="1">
+            <p class="hm-eyebrow">Get In Touch</p>
+            <h2 class="hm-sec-h2 hm-sec-h2--split">Ready to Start <span class="hm-serif-gold">Your Website?</span></h2>
+
+            <div class="hm-contact-info">
+              <p class="hm-contact-lead">Send your project details below or book a free 15-minute discovery call directly on my calendar—whichever feels easier for you.</p>
+
+              <div class="hm-contact-card">
+                <div class="hm-contact-card-top">
+                  <span class="hm-contact-card-label">Direct Email</span>
+                  <span class="hm-about-status-pill">
+                    <span class="hm-availability-dot" aria-hidden="true"></span>
+                    <span>Available for Projects</span>
+                  </span>
+                </div>
+                <div class="hm-contact-email-row">
+                  <a href="mailto:hemmasmohamed7@gmail.com" class="hm-contact-email-link">hemmasmohamed7@gmail.com</a>
+                  <button type="button" id="hm-copy-email" class="hm-copy-btn" data-hm-copy="hemmasmohamed7@gmail.com" aria-label="Copy email address hemmasmohamed7@gmail.com">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                    </svg>
+                    <span class="hm-copy-label">Copy Email</span>
+                  </button>
+                </div>
+
+                <div class="hm-contact-card-divider" aria-hidden="true"></div>
+
+                <div class="hm-contact-call-row">
+                  <div class="hm-contact-call-meta">
+                    <span class="hm-contact-call-title">15-Minute Discovery Call</span>
+                    <span class="hm-contact-call-sub">Quick video call via Cal.com</span>
+                  </div>
+                  <button type="button" class="hm-btn-pill hm-btn-sm" data-hm-open-cal="1">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                      <line x1="16" y1="2" x2="16" y2="6" />
+                      <line x1="8" y1="2" x2="8" y2="6" />
+                      <line x1="3" y1="10" x2="21" y2="10" />
+                    </svg>
+                    <span>Book a Call</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="hm-contact-highlights">
+                <div class="hm-contact-point">
+                  <span class="hm-contact-point-num">01</span>
+                  <div>
+                    <strong class="hm-contact-point-title">Direct Developer Communication</strong>
+                    <p class="hm-contact-point-desc">You speak directly with the developer designing, building, and testing your site.</p>
+                  </div>
+                </div>
+                <div class="hm-contact-point">
+                  <span class="hm-contact-point-num">02</span>
+                  <div>
+                    <strong class="hm-contact-point-title">Practical Scope &amp; Clear Plan</strong>
+                    <p class="hm-contact-point-desc">Honest recommendations tailored to your business goals without unnecessary bloat.</p>
+                  </div>
+                </div>
+                <div class="hm-contact-point">
+                  <span class="hm-contact-point-num">03</span>
+                  <div>
+                    <strong class="hm-contact-point-title">Email Brief or Live Call</strong>
+                    <p class="hm-contact-point-desc">Write a short brief anytime or pick a 15-minute time slot directly via Cal.com.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a href="mailto:hemmasmohamed7@gmail.com" class="hm-outline-pill">Email Directly &nbsp;&rarr;</a>
+          </div>
+
+          <div class="hm-contact-col-right hm-reveal" data-hm-reveal="1">
+            <div class="hm-contact-shell" id="hm-contact-shell">
+              <div class="hm-contact-tabs" role="tablist" aria-label="Choose how to get in touch">
+                <button type="button" class="hm-contact-tab is-active" id="hm-ctab-form" role="tab" aria-selected="true" aria-controls="hm-cpanel-form" data-hm-contact-tab="form">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="4" width="20" height="16" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                  <span>Send Project Brief</span>
+                </button>
+                <button type="button" class="hm-contact-tab" id="hm-ctab-call" role="tab" aria-selected="false" aria-controls="hm-cpanel-call" data-hm-contact-tab="call">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                    <line x1="16" y1="2" x2="16" y2="6" />
+                    <line x1="8" y1="2" x2="8" y2="6" />
+                    <line x1="3" y1="10" x2="21" y2="10" />
+                  </svg>
+                  <span>Book 15-Min Call</span>
+                  <span class="hm-contact-tab-pill">Cal.com</span>
+                </button>
+              </div>
+
+              <div id="hm-cpanel-form" class="hm-contact-panel" role="tabpanel" aria-labelledby="hm-ctab-form">
+                <form id="hm-contact-form" class="hm-contact-form" method="post" action="/api/contact" novalidate>
+                  <div class="hm-hp-field" aria-hidden="true">
+                    <label for="hm-company-website">Company Website</label>
+                    <input type="text" id="hm-company-website" name="company_website" tabindex="-1" autocomplete="off" />
+                  </div>
+
+                  <div class="hm-form-head">
+                    <div>
+                      <span class="hm-form-kicker">Project Inquiry</span>
+                      <h3 class="hm-form-title">Send Your Website Details</h3>
+                    </div>
+                    <span class="hm-form-req-note">* Required fields</span>
+                  </div>
+
+                  <div class="hm-form-row">
+                    <div class="hm-form-field">
+                      <label for="hm-name">Your Name <span class="hm-req" aria-hidden="true">*</span></label>
+                      <input type="text" id="hm-name" name="name" required aria-required="true" placeholder="Your full name" autocomplete="name" />
+                      <span class="hm-field-error" id="hm-err-name" aria-live="polite"></span>
+                    </div>
+
+                    <div class="hm-form-field">
+                      <label for="hm-email">Email Address <span class="hm-req" aria-hidden="true">*</span></label>
+                      <input type="email" id="hm-email" name="email" required aria-required="true" placeholder="you@company.com" autocomplete="email" />
+                      <span class="hm-field-error" id="hm-err-email" aria-live="polite"></span>
+                    </div>
+                  </div>
+
+                  <div class="hm-form-field">
+                    <label for="hm-project-type">What Do You Need?</label>
+                    <div class="hm-select-wrap">
+                      <select id="hm-project-type" name="project_type">
+                        <option value="New Business Website">New Business Website</option>
+                        <option value="WordPress &amp; Elementor Website">WordPress &amp; Elementor Website</option>
+                        <option value="Website Redesign">Website Redesign</option>
+                        <option value="Speed &amp; Mobile Optimization">Speed &amp; Mobile Optimization</option>
+                        <option value="Freelance / Agency Support">Freelance / Agency Support</option>
+                      </select>
+                      <svg class="hm-select-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="m6 9 6 6 6-6" />
+                      </svg>
+                    </div>
+                  </div>
+
+                  <div class="hm-form-field">
+                    <label for="hm-message">Tell Me About Your Project <span class="hm-req" aria-hidden="true">*</span></label>
+                    <textarea id="hm-message" name="message" rows="5" required aria-required="true" placeholder="Describe what kind of website you want, your main goal, and your timeline..."></textarea>
+                    <span class="hm-field-hint">Tip: Include your goals, rough number of pages, or a current website URL if you have one.</span>
+                    <span class="hm-field-error" id="hm-err-message" aria-live="polite"></span>
+                  </div>
+
+                  <div class="hm-form-actions">
+                    <button type="submit" id="hm-submit-btn" class="hm-btn-pill">
+                      <span class="hm-btn-label">Send Message</span>
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M5 12h14" />
+                        <path d="m12 5 7 7-7 7" />
+                      </svg>
+                    </button>
+                  </div>
+
+                  <div id="hm-form-status" class="hm-form-status" role="status" aria-live="polite"></div>
+                </form>
+              </div>
+
+              <div id="hm-cpanel-call" class="hm-contact-panel" role="tabpanel" aria-labelledby="hm-ctab-call" hidden>
+                <div class="hm-cal-card" id="hm-cal-card">
+                  <div class="hm-form-head">
+                    <div>
+                      <span class="hm-form-kicker">15-Min Discovery Call</span>
+                      <h3 class="hm-form-title">Schedule a Free Consultation</h3>
+                      <p class="hm-cal-sub">Choose a date and time that suits you—your local timezone is adjusted automatically.</p>
+                    </div>
+                  </div>
+
+                  <div id="hm-cal-inline" class="hm-cal-embed" data-cal-link="mohamed-hemmas-63iovb/15min">
+                    <div class="hm-cal-loading" id="hm-cal-loading" aria-live="polite">
+                      <span class="hm-cal-spinner" aria-hidden="true"></span>
+                      <span>Loading available time slots from Cal.com...</span>
+                    </div>
+                  </div>
+
+                  <div class="hm-cal-footer">
+                    <span>Powered by Cal.com · Instant calendar confirmation</span>
+                    <a href="https://cal.com/mohamed-hemmas-63iovb/15min" target="_blank" rel="noopener noreferrer" class="hm-cal-ext-link">Open in New Tab &rarr;</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="colophon" class="hm-footer" role="contentinfo" aria-label="Site Footer">
+    <div class="hm-footer-inner">
+      <div class="hm-footer-top">
+        <div class="hm-footer-brand">
+          <a href="#hero" class="hm-footer-logo-link" aria-label="Hemmas Mohamed — Back to Home">
+            <span class="hm-footer-emblem-ring">
+              <img src="/assets/images/hm-monogram-logo-transparent-300x171.png" alt="Hemmas Mohamed HM Monogram Logo" width="48" height="28" loading="lazy" decoding="async" />
+            </span>
+            <div>
+              <span class="hm-footer-name">HEMMAS MOHAMED</span>
+              <span class="hm-footer-role">Professional Web Developer</span>
+            </div>
+          </a>
+          <p class="hm-footer-summary">I build fast, mobile-friendly, and easy-to-manage WordPress websites designed to help your business grow online.</p>
+          <span class="hm-about-status-pill hm-footer-status">
+            <span class="hm-availability-dot" aria-hidden="true"></span>
+            <span>Available for Select Projects</span>
+          </span>
+        </div>
+
+        <nav class="hm-footer-nav" aria-label="Footer Navigation">
+          <span class="hm-footer-col-label">Quick Links</span>
+          <ul class="hm-footer-links">
+            <li><a href="#work">Projects</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#process">How I Work</a></li>
+            <li><a href="#technologies">Skills &amp; Tools</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="hm-footer-connect">
+          <span class="hm-footer-col-label">Direct Contact</span>
+          <a href="mailto:hemmasmohamed7@gmail.com" class="hm-footer-email">hemmasmohamed7@gmail.com</a>
+          <p class="hm-footer-availability">Available for custom business websites, WordPress redesigns, and freelance agency support.</p>
+          <div class="hm-footer-actions">
+            <a href="#contact" class="hm-footer-cta-link">
+              <span>Start a Project</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hm-footer-bottom">
+        <p class="hm-footer-copy">&copy; <span id="hm-copy-year">2026</span> Hemmas Mohamed. All rights reserved.</p>
+        <button type="button" id="hm-back-to-top" class="hm-back-to-top" aria-label="Scroll back to top">
+          <span>Back to Top</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 19V5" /><path d="m5 12 7-7 7 7" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PROJECT DETAILS MODAL -->
+  <div id="hm-project-modal" class="hm-modal" role="dialog" aria-modal="true" aria-labelledby="hm-modal-title" hidden>
+    <div class="hm-modal-backdrop" data-hm-modal-close></div>
+    <div class="hm-modal-panel" role="document">
+      <button type="button" class="hm-modal-close" data-hm-modal-close aria-label="Close project details">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+          <path d="M18 6 6 18M6 6l12 12" />
+        </svg>
+      </button>
+      <span class="hm-modal-category" id="hm-modal-category"></span>
+      <h3 class="hm-modal-title" id="hm-modal-title"></h3>
+      <p class="hm-modal-desc" id="hm-modal-desc"></p>
+      <ul class="hm-work-deliverables" id="hm-modal-deliverables"></ul>
+      <div class="hm-modal-tech" id="hm-modal-tech"></div>
+      <div class="hm-modal-actions" id="hm-modal-actions"></div>
+    </div>
+  </div>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>

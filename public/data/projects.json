@@ -1,0 +1,83 @@
+[
+  {
+    "num": "01",
+    "filter": "personal",
+    "isFeatured": true,
+    "emblemStyle": false,
+    "mockupHost": "auto",
+    "mockupPortrait": "/assets/images/hemmas-hero-portrait-gold-240x300.jpg",
+    "badge": "Featured Personal Build · Live",
+    "category": "Business & Portfolio Website",
+    "title": "Hemmas Mohamed — Official Website",
+    "summary": "A custom dark-luxury WordPress website engineered for clear client positioning, fast page loads, responsive mobile navigation, and a native contact system.",
+    "image": "/assets/images/hm-monogram-logo-transparent-1024x584.png",
+    "alt": "Hemmas Mohamed — Official Website project preview",
+    "deliverables": [
+      "Custom 3-zone header with mobile menu drawer",
+      "Hero showcase with live typing headline",
+      "Secure contact form & Cal.com 15-min booking"
+    ],
+    "tech": [
+      "WordPress",
+      "Elementor",
+      "Custom CSS/JS",
+      "Serverless API"
+    ],
+    "ctaLabel": "Start a Similar Project",
+    "ctaUrl": "#contact"
+  },
+  {
+    "num": "02",
+    "filter": "personal",
+    "isFeatured": false,
+    "emblemStyle": false,
+    "mockupHost": "",
+    "mockupPortrait": "",
+    "badge": "Personal Showcase",
+    "category": "Layout & Performance System",
+    "title": "Dark Luxury Design & Speed System",
+    "summary": "A structured WordPress design kit built with legible typography, consistent spacing, and lightweight scroll animations that never slow down your website.",
+    "image": "/assets/images/hm-monogram-logo-transparent-1024x584.png",
+    "alt": "Dark Luxury Design & Speed System project preview",
+    "deliverables": [
+      "Global color & font system for easy editing",
+      "Desktop, tablet, and mobile breakpoint tuning",
+      "Zero heavy animation libraries for faster loading"
+    ],
+    "tech": [
+      "Elementor Kit",
+      "Responsive Grid",
+      "Speed Hygiene",
+      "Accessibility"
+    ],
+    "ctaLabel": "See How I Work",
+    "ctaUrl": "#process"
+  },
+  {
+    "num": "03",
+    "filter": "client",
+    "isFeatured": false,
+    "emblemStyle": true,
+    "mockupHost": "",
+    "mockupPortrait": "",
+    "badge": "Client Work · Private",
+    "category": "Confidential Client Portfolio",
+    "title": "Custom Client Websites",
+    "summary": "Commercial client builds and custom business websites are shared privately during a consultation call while public case studies are pending client release.",
+    "image": "/assets/images/hm-monogram-logo-transparent-1024x584.png",
+    "alt": "Custom Client Websites project preview",
+    "deliverables": [
+      "Tailored business websites & landing pages",
+      "Clean content management for business owners",
+      "Private portfolio walkthrough upon inquiry"
+    ],
+    "tech": [
+      "WordPress",
+      "Elementor",
+      "Business Sites",
+      "Optimization"
+    ],
+    "ctaLabel": "Request Private Examples",
+    "ctaUrl": "#contact"
+  }
+]

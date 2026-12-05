@@ -1,0 +1,11 @@
+node_modules/
+.vercel/
+.env
+.env.*
+!.env.example
+backups/
+infinityfree-deploy/
+tmp_*
+*.log
+.DS_Store
+Thumbs.db
